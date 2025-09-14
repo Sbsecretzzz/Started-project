@@ -1,0 +1,21 @@
+#Implemente una función en Python que reciba una lista de números enteros y un
+#exponente “n”. Su función deberá modificar cada uno de los elementos de la lista,
+#elevándolos a la potencia “n"
+
+
+def multi(lista,exponente): # Se recibe una lista y exponente
+    return [x ** exponente for x in lista] # se devuelve la lista con los elementos elevados al exponente 
+# el numero se eleva al exponenete para cada numero de la lista
+
+def main():
+    numeros=input("Ingrese los numeros de su lista") # Separa con espacio los numeros recuerda eso
+    lista = [int(x) for x in numeros.split()] #El split() divide la cadena en una lista
+    exponente= int(input("Ingrese el exponente:"))
+
+    print("La lista de elevados es :",multi(lista,exponente))
+
+
+main()
+
+
+

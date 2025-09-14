@@ -1,0 +1,28 @@
+#Escriba un programa que calcule los términos de la Serie de Fibonacci mediante
+#el uso de una función recursiva.
+#Considere que el término “n” de la serie está dado por: f(n) = f(n-1) + f(n-2).
+#Además, debe tener en cuenta que f(0) = 0 y que f(1) = 1
+
+
+def fibonacci(numero):
+    if numero==0 or numero==1:
+        return numero
+    else:
+        return fibonacci(numero-1)+ fibonacci(numero-2)
+
+
+def main():
+    numero=int(input("Ingrese el numero:"))
+    print("La serie de fibonacci es:")
+    for i in range(numero):
+        print(fibonacci(i),end="")
+    print()
+
+main()
+
+
+
+
+
+
+ 
